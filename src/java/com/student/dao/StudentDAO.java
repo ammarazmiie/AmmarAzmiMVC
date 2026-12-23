@@ -16,7 +16,7 @@ import java.util.List;
 public class StudentDAO {
     public List<Student> getAllStudents() throws SQLException {
         List<Student> list = new ArrayList<>();
-        String sql = "SELECT id, matric_no, name, email, program FROM students ORDER BY id DESC";
+        String sql = "SELECT id, matric_no, name, email, program FROM students ORDER BY id ASC";
 
         try (Connection conn = DBConnection.getConnection();
              PreparedStatement ps = conn.prepareStatement(sql);
